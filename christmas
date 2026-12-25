@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Merry Christmas 🎄</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="christmas.css">
+</head>
+
+<body>
+
+    <div class="floating-hearts">
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+    </div>
+
+    <div id="snow" class="snow"></div>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="nav-logo">♡ 예림</a>
+
+        <div class="nav-links">
+            <a href="love-letter.html">Love Letter</a>
+            <a href="pictures.html">My Favourite Pictures</a>
+            <a href="open-when.html">Open When...</a>
+            <a href="reasons.html">Reasons I Love You</a>
+            <a href="music.html">Our Song</a>
+            <a href="quiz.html">Mini Game</a>
+            <a href="christmas.html" class="active">Christmas</a>
+            <a href="surprise.html">Surprise</a>
+        </div>
+
+    </nav>
+
+    <main class="page">
+
+        <p class="small-text">❄ Merry Christmas, my love ❄</p>
+
+        <h2>Merry Christmas 🎄</h2>
+
+        <p class="page-subtitle">
+            I made you a little Christmas corner. Open everything below.
+        </p>
+
+        <div class="letter">
+
+            <div class="letter-decoration">❄ ♡ ❄</div>
+
+            <p class="letter-greeting">My love,</p>
+
+            <p>
+                Merry Christmas. Having you in my life is the best gift I could ask for,
+                and nothing under any tree could ever compare.
+            </p>
+
+            <p>
+                Thank you for every laugh, every hug, and every ordinary day that
+                turns into a memory because you're in it. I hope this season feels
+                as warm and as bright as you make my world.
+            </p>
+
+            <p class="letter-ending">I love you more than all the lights on every tree ♡</p>
+
+            <p class="signature">Forever yours</p>
+
+        </div>
+
+        <h3 class="christmas-heading">Open your gifts 🎁</h3>
+
+        <div class="envelope-grid gift-grid">
+
+            <div class="envelope" data-title="A memory" data-message="Write your first Christmas gift message here.">
+                <span class="envelope-icon">🎁</span>
+                <span>A memory</span>
+            </div>
+
+            <div class="envelope" data-title="A wish" data-message="Write your second Christmas gift message here.">
+                <span class="envelope-icon">🎁</span>
+                <span>A wish</span>
+            </div>
+
+            <div class="envelope" data-title="A promise" data-message="Write your third Christmas gift message here.">
+                <span class="envelope-icon">🎁</span>
+                <span>A promise</span>
+            </div>
+
+        </div>
+
+        <h3 class="christmas-heading">My promises for next year 🌷</h3>
+
+        <ul class="promise-list">
+            <li>To keep making you laugh every single day.</li>
+            <li>To always listen, even when it's hard.</li>
+            <li>To make more memories with you than we can count.</li>
+            <li>To love you a little more tomorrow than today.</li>
+        </ul>
+
+    </main>
+
+    <div id="letterModal" class="letter-modal">
+
+        <div class="letter-popup">
+
+            <button id="closeLetter" class="close-letter">×</button>
+
+            <div class="popup-heart">♡</div>
+
+            <h3 id="letterTitle"></h3>
+
+            <p id="letterMessage"></p>
+
+            <p class="popup-signature">Merry Christmas ♡</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script src="christmas.js"></script>
+
+</body>
+</html>
