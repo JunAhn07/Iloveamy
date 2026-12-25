@@ -1731,3 +1731,82 @@ button:hover,
         font-size: 1.2rem;
     }
 }
+
+/* =========================================================
+   CHRISTMAS
+========================================================= */
+
+.snow {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.snowflake {
+    position: absolute;
+    top: -30px;
+    color: #ffffff;
+    animation: snowFall linear infinite;
+}
+
+@keyframes snowFall {
+
+    from {
+        transform: translateY(0) translateX(0);
+    }
+
+    to {
+        transform: translateY(110vh) translateX(var(--drift, 30px));
+    }
+}
+
+.christmas-heading {
+    font-size: 2rem;
+    margin: 50px 0 10px;
+}
+
+.gift-grid .envelope {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gift-grid .envelope:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(100, 60, 140, 0.2);
+}
+
+.promise-list {
+    list-style: none;
+    max-width: 600px;
+    margin: 25px auto 0;
+    display: grid;
+    gap: 14px;
+    position: relative;
+    z-index: 2;
+}
+
+.promise-list li {
+    padding: 16px 22px 16px 48px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 16px;
+    text-align: left;
+    line-height: 1.5;
+    color: #6d5583;
+    box-shadow: 0 8px 20px rgba(100, 60, 140, 0.1);
+    position: relative;
+}
+
+.promise-list li::before {
+    content: "❄";
+    position: absolute;
+    left: 18px;
+    color: #a980c5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .snowflake {
+        animation: none;
+    }
+}
