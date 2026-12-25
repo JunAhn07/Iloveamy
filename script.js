@@ -922,3 +922,37 @@ const results = {
     showQuestion();
 
 })();
+
+/* =========================================================
+   CHRISTMAS SNOW
+========================================================= */
+
+(function () {
+
+    const snow = document.getElementById("snow");
+
+    if (!snow) {
+        return;
+    }
+
+    const flakes = 45;
+
+    for (let i = 0; i < flakes; i++) {
+
+        const flake = document.createElement("span");
+
+        flake.className = "snowflake";
+        flake.textContent = "❄";
+
+        flake.style.left = Math.random() * 100 + "%";
+        flake.style.fontSize = 10 + Math.random() * 14 + "px";
+        flake.style.opacity = 0.5 + Math.random() * 0.4;
+        flake.style.animationDuration = 8 + Math.random() * 9 + "s";
+        flake.style.animationDelay = "-" + Math.random() * 15 + "s";
+        flake.style.setProperty("--drift", (Math.random() * 80 - 40) + "px");
+
+        snow.appendChild(flake);
+
+    }
+
+})();
